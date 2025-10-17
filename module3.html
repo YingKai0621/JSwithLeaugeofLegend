@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Photo Gallery</title>
+  <link rel="stylesheet" href="CSS/testjs.css">
+  <script src="JS/here.js" defer></script>
+</head>
+<body>
+  <div id="image">
+    Hover over an image below to display here.
+  </div>
+  <div class="flex">
+  <img class="preview" alt="Jinx" src="image/jinx.jpg" onmouseover="diChuot(this)" onmouseleave="diChuotRa()">
+  <img class="preview" alt="Lee Sin" src="image/leesin.jpg" onmouseover="diChuot(this)" onmouseleave="diChuotRa()">
+  <img class="preview" alt="Zed" src="image/Zed.jpg" onmouseover="diChuot(this)" onmouseleave="diChuotRa()" >
+  <img class="preview" alt="Yasuo" src="image/Yasuo.jpg" onmouseover="diChuot(this)" onmouseleave="diChuotRa()"> 
+  <img class="preview" alt="Xinzhao" src="image/xinzhao.jpg" onmouseover="diChuot(this)" onmouseleave="diChuotRa()">
+  <img class="preview" alt="MasterYi" src="image/MasterYi.jpg" onmouseover="diChuot(this)" onmouseleave="diChuotRa()" >
+  </div>
+  <br>
+
+  <button class="baby" onclick="chooseAgent()">
+	<span class="shine">Click here to random your character.</span>
+  </button>
+
+  <div id="chooseAgent">
+	<img id = "kek" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBi59KIZWbTQTde-0Qp6f-RiVMTOsjZVjz2A&s" alt="">
+  </div>
+</body>
+</html>
